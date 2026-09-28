@@ -137,13 +137,13 @@ jobs:
             ### Installation
 
             ```sh
-            curl -sfS https://9routerx.hyberorbit.com/install | sh
+            curl -sfS https://9routerx.cosmaxis.com/install | sh
             ```
 
             ### Remote VPS install (from local laptop)
 
             ```sh
-            curl -sfS https://9routerx.hyberorbit.com/install | sh -s -- --remote-vps
+            curl -sfS https://9routerx.cosmaxis.com/install | sh -s -- --remote-vps
             ```
 
             ### Features
@@ -154,6 +154,6 @@ jobs:
             - npm permission fix (EACCES/EEXIST prevention)
             - Cloudflare Worker endpoints for stable install URLs
 
-            **Full Changelog**: https://github.com/thinhngotony/9routerx/compare/v1.0.0...${{ steps.version.outputs.VERSION }}
+            **Full Changelog**: https://github.com/Cosmaxis/9routerx/compare/v1.0.0...${{ steps.version.outputs.VERSION }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

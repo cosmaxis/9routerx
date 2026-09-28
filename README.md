@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/platforms-Linux%20%7C%20macOS-blue" alt="Platforms">
   <img src="https://img.shields.io/badge/install-one--command-brightgreen" alt="One-command install">
   <img src="https://img.shields.io/badge/self--healing-systemd%20auto--restart-orange" alt="Self-healing">
-  <img src="https://img.shields.io/github/license/thinhngotony/9routerx" alt="License">
+  <img src="https://img.shields.io/github/license/Cosmaxis/9routerx" alt="License">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome">
 </p>
 
@@ -24,20 +24,20 @@
 **Install on this machine (macOS or Linux):**
 
 ```sh
-curl -sfS https://9routerx.hyberorbit.com/install | sh
+curl -sfS https://9routerx.cosmaxis.com/install | sh
 ```
 
 **Install in a specific mode:**
 
 ```sh
 # Local machine with Cursor IDE login
-curl -sfS https://9routerx.hyberorbit.com/install | sh -s -- --local-cursor
+curl -sfS https://9routerx.cosmaxis.com/install | sh -s -- --local-cursor
 
 # VPS / headless server (no GUI, systemd auto-start included)
-curl -sfS https://9routerx.hyberorbit.com/install | sh -s -- --vps-headless
+curl -sfS https://9routerx.cosmaxis.com/install | sh -s -- --vps-headless
 
 # Sync Cursor tokens from this machine to a remote VPS (auto-installs if needed)
-curl -sfS https://9routerx.hyberorbit.com/install | sh -s -- --sync-to root@YOUR_VPS_IP --ssh-port 22
+curl -sfS https://9routerx.cosmaxis.com/install | sh -s -- --sync-to root@YOUR_VPS_IP --ssh-port 22
 ```
 
 **From a local clone:**
@@ -195,8 +195,8 @@ This repo ships a Cloudflare Worker that exposes clean install URLs:
 
 | URL | Description |
 | --- | --- |
-| `https://9routerx.hyberorbit.com/install` | Universal installer |
-| `https://9routerx.hyberorbit.com/install.sh` | Installer (explicit `.sh`) |
+| `https://9routerx.cosmaxis.com/install` | Universal installer |
+| `https://9routerx.cosmaxis.com/install.sh` | Installer (explicit `.sh`) |
 
 **Deploy:**
 
@@ -205,7 +205,7 @@ npm install -g wrangler
 wrangler deploy
 ```
 
-Then map your domain route: `9routerx.hyberorbit.com/*` → Worker `9routerx`.
+Then map your domain route: `9routerx.cosmaxis.com/*` → Worker `9routerx`.
 
 ---
 
@@ -369,7 +369,7 @@ rm -f /etc/systemd/system/9router.service
 systemctl daemon-reload
 
 # Re-run the installer
-curl -sfS https://9routerx.hyberorbit.com/install | sh -s -- --vps-headless
+curl -sfS https://9routerx.cosmaxis.com/install | sh -s -- --vps-headless
 ```
 
 </details>
@@ -442,5 +442,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <sub>Built with care by <a href="https://hyberorbit.com">Hyber Orbit</a></sub>
+  <sub>Built with care by <a href="https://cosmaxis.com">Cosmaxis</a></sub>
 </p>

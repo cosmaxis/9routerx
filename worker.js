@@ -6,7 +6,7 @@ export default {
     let version = "latest";
     try {
       const release = await fetch(
-        "https://api.github.com/repos/thinhngotony/9routerx/releases/latest",
+        "https://api.github.com/repos/Cosmaxis/9routerx/releases/latest",
         {
           headers: { "User-Agent": "9routerx-worker" },
           cf: { cacheTtl: 60 },
@@ -21,7 +21,7 @@ export default {
     }
 
     const ref = version !== "latest" ? version : "master";
-    const base = `https://raw.githubusercontent.com/thinhngotony/9routerx/${ref}`;
+    const base = `https://raw.githubusercontent.com/Cosmaxis/9routerx/${ref}`;
 
     const routes = {
       "/install": `${base}/install-universal.sh`,
@@ -35,13 +35,13 @@ export default {
         `9routerx API v${displayVersion}
 
 Install:
-  curl -sfS https://9routerx.hyberorbit.com/install | sh
+  curl -sfS https://9routerx.cosmaxis.com/install | sh
 
 Raw scripts:
   /install.sh
   /bootstrap
 
-Documentation: https://github.com/thinhngotony/9routerx
+Documentation: https://github.com/Cosmaxis/9routerx
 `,
         { headers: { "Content-Type": "text/plain" } },
       );

@@ -12,14 +12,14 @@ BOLD='\033[1m'
 NC='\033[0m'
 
 # ── Version detection ────────────────────────────────────────────────────────
-VERSION=$(curl -sfS "https://api.github.com/repos/thinhngotony/9routerx/releases/latest" 2>/dev/null \
+VERSION=$(curl -sfS "https://api.github.com/repos/Cosmaxis/9routerx/releases/latest" 2>/dev/null \
   | awk -F '"' '/tag_name/ {print $4; exit}' | sed 's/^v//')
 
 if printf '%s' "${VERSION:-}" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+'; then
-  BASE_URL="https://raw.githubusercontent.com/thinhngotony/9routerx/v${VERSION}"
+  BASE_URL="https://raw.githubusercontent.com/Cosmaxis/9routerx/v${VERSION}"
 else
   VERSION="dev"
-  BASE_URL="https://raw.githubusercontent.com/thinhngotony/9routerx/master"
+  BASE_URL="https://raw.githubusercontent.com/Cosmaxis/9routerx/master"
 fi
 
 # ── Detect OS ────────────────────────────────────────────────────────────────
