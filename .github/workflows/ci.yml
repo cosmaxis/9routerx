@@ -13,7 +13,9 @@ permissions:
 jobs:
   lint:
     name: Lint Shell Scripts
-    runs-on: ubuntu-latest
+    runs-on:
+      group: Default
+      labels: [self-hosted, Linux, ARM64, mac-server]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,7 +35,9 @@ jobs:
 
   syntax-check:
     name: Syntax Check
-    runs-on: ubuntu-latest
+    runs-on:
+      group: Default
+      labels: [self-hosted, Linux, ARM64, mac-server]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -58,7 +62,9 @@ jobs:
 
   test-functional:
     name: Functional Tests
-    runs-on: ubuntu-latest
+    runs-on:
+      group: Default
+      labels: [self-hosted, Linux, ARM64, mac-server]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -102,7 +108,9 @@ jobs:
   release:
     name: Create Release
     needs: [lint, syntax-check, test-functional]
-    runs-on: ubuntu-latest
+    runs-on:
+      group: Default
+      labels: [self-hosted, Linux, ARM64, mac-server]
     if: startsWith(github.ref, 'refs/tags/v')
     steps:
       - name: Checkout
